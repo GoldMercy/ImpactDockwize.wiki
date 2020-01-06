@@ -1,3 +1,3 @@
-# **Visuals**
+
 ***
 Visueel zit er nog veel werk aan de applicatie. Wat wij tijdens het project hebben gedaan is vooral de functionele kant. Zoveel mogelijk features toevoegen en daardoor weinig aan het visuele aspect gedaan. Wij denken dat de pagina's een prima verdeling zijn. Echter kan er op de pagina's zelf nog wat onderscheidt worden gemaakt. Zo is er nu een input pagina met 10 knoppen. Hiervoor zijn er 5 voor het toevoegen van vragen en vragenlijsten en 5 voor het bekijken van de vragen en vragenlijsten en het invullen en versturen van deze lijsten. 
