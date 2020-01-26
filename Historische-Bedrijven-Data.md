@@ -1,0 +1,3 @@
+Op de admin pagina is het mogelijk om bij het aanpassen van een bedrijf 'nieuw meetpunt' te kiezen. Deze functie slaat de nieuwe data op, terwijl het vorige meetpunt wordt verplaatst naar de historische data tabel. Wanneer het meetpunt wordt verwijderd, wordt de meest recente data uit de historische tabel opgehaald (als deze beschikbaar is.)
+
+Met deze data kan onder andere een vergelijking worden gemaakt hoe een bedrijf over een bepaalde tijd is gegroeid. Wij hebben hier een voorbeeld van gemaakt in de vorm van een omzet grafiek. Een vervolgstap hierin zou kunnen zijn dat er voor meerdere soorten data een grafiek wordt gemaakt, en dat de gebruiker een tijdsframe kan selecteren.
